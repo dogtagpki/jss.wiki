@@ -8,6 +8,8 @@ Some of the contents are being moved into this GitHub Wiki.
 If you notice a broken link please feel free to file an issue or link:https://www.dogtagpki.org/wiki/Contact_Us[contact us].
 Thanks!
 
+NOTE: As much of the JSS documentation is sorely out-of-date, updated information will be a work in progress, and many portions of any legacy documentation will be re-written over the course of time. Stay tuned!
+
 = Documentation =
 
 * link:Overview[Overview]
