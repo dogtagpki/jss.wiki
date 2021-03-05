@@ -1,3 +1,7 @@
+= Supported Platforms =
+
+* link:CentOS[CentOS]
+
 = Testing JSS =
 
 * link:Testing-PKCS11Constants[Testing PKCS11Constants]
