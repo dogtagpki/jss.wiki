@@ -1,0 +1,20 @@
+= Overview =
+
+Before you use JSS, you should have a good understanding of the crypto technologies it uses. You might want to read these documents:
+
+* link:https://developer.mozilla.org/en-US/docs/Introduction_to_Public-Key_Cryptography[Introduction to Public-Key Cryptography]. Explains the basic concepts of public-key cryptography that underlie NSS and JSS.
+* link:https://developer.mozilla.org/en-US/docs/Introduction_to_SSL[Introduction to SSL]. Introduces the SSL protocol, including information about cryptographic ciphers supported by SSL and the steps involved in the SSL handshake.
+
+For information on downloading NSS releases, see link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/NSS_Sources_Building_Testing[NSS sources building testing].
+
+Read link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/JSS/Using_JSS[Using JSS] to get you started with development after you've built and downloaded it.
+
+Information on JSS planning can be found at link:http://wiki.mozilla.org/NSS[wiki.mozilla.org], including:
+
+* link:http://wiki.mozilla.org/FIPS_Validation[NSS FIPS Validation]
+* link:http://wiki.mozilla.org/NSS:Roadmap[NSS Roadmap page]
+
+= See Also =
+
+* link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/JSS/JSS_FAQ[JSS FAQ]
+* link:https://www.dogtagpki.org/wiki/JSS_API[JSS API]
