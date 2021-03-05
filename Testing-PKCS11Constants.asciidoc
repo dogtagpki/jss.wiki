@@ -1,0 +1,5 @@
+= Overview =
+
+The `PKCS11Constants` are being tested in link:https://github.com/dogtagpki/jss/blob/master/org/mozilla/jss/tests/TestPKCS11Constants.java[TestPKCS11Constants.java] in the pre-release phase only.
+
+See link:https://github.com/dogtagpki/jss/pull/681[Ticket #681 - Enable BETA flag].
