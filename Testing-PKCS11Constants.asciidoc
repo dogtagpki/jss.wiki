@@ -1,6 +1,6 @@
 = Overview =
 
-The `PKCS11Constants` are tested in link:https://github.com/dogtagpki/jss/blob/master/org/mozilla/jss/tests/TestPKCS11Constants.java[TestPKCS11Constants.java] during the pre-release phase only.
+The `PKCS11Constants` are tested in link:https://github.com/dogtagpki/jss/blob/master/org/mozilla/jss/tests/TestPKCS11Constants.java[TestPKCS11Constants.java] during the pre-release phase (see link:https://github.com/dogtagpki/jss/pull/681[PR #681 - Enable BETA flag]).
 
 See link:https://github.com/dogtagpki/jss/blob/master/cmake/JSSTests.cmake#L115-L120[JSSTests.cmake]:
 
@@ -16,4 +16,3 @@ See link:https://github.com/dogtagpki/jss/blob/master/cmake/JSSTests.cmake#L115-
 = See Also =
 
 * link:https://github.com/dogtagpki/jss/blob/master/docs/pkcs11_constants.md[PKCS11Constants]
-* link:https://github.com/dogtagpki/jss/pull/681[PR #681 - Enable BETA flag]
