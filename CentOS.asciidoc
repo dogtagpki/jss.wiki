@@ -1,0 +1,4 @@
+= cmake =
+
+* New cmake on EPEL7:
+https://src.fedoraproject.org/rpms/cmake3/commits/epel7
