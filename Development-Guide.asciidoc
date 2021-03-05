@@ -19,14 +19,3 @@
 = Packaging =
 
 * link:https://www.dogtagpki.org/wiki/JSS_Fedora_Packaging[JSS Fedora Packaging]
-
-= See Also =
-
-* link:https://www.dogtagpki.org/wiki/JSS_on_Mozilla[JSS on Mozilla]
-* link:https://www.dogtagpki.org/wiki/Java[Java]
-* link:https://www.dogtagpki.org/wiki/Java_PKCS11[Java PKCS11]
-* link:https://www.dogtagpki.org/wiki/JNI[JNI]
-* link:https://www.dogtagpki.org/wiki/Tomcat_JSS[Tomcat JSS]
-* link:https://www.dogtagpki.org/wiki/Random_Number_Generator[Random Number Generator]
-* link:https://www.dogtagpki.org/wiki/JSSE[JSSE]
-* link:https://github.com/candlepin/candlepin[Candlepin]
