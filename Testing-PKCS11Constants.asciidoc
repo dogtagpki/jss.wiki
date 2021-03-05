@@ -16,4 +16,4 @@ See link:https://github.com/dogtagpki/jss/blob/master/cmake/JSSTests.cmake#L115-
 = See Also =
 
 * link:https://github.com/dogtagpki/jss/blob/master/docs/pkcs11_constants.md[PKCS11Constants]
-* link:https://github.com/dogtagpki/jss/pull/681[Ticket #681 - Enable BETA flag]
+* link:https://github.com/dogtagpki/jss/pull/681[PR #681 - Enable BETA flag]
