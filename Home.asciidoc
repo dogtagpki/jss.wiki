@@ -12,7 +12,7 @@ NOTE: As much of the JSS documentation is sorely out-of-date, updated informatio
 
 = Documentation =
 
-* link:Overview[Overview]
+* link:Introduction[Introduction]
 * link:Development-Guide[Development Guide]
 
 = See Also =
