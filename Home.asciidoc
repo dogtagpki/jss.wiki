@@ -2,8 +2,7 @@
 
 Welcome to JSS's GitHub Wiki!
 
-The main JSS website is located at https://www.dogtagpki.org/wiki/JSS.
-Some of the contents are being moved into this GitHub Wiki.
+The contents are still being moved from https://www.dogtagpki.org into this GitHub Wiki.
 
 If you notice a broken link please feel free to file an issue or link:https://github.com/dogtagpki/pki/wiki/Contact-Us[contact us].
 Thanks!
