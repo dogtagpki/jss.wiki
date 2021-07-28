@@ -4,7 +4,7 @@ By default the CI will test against the latest Fedora version and its previous v
 
 = Configuring Test Matrix =
 
-For example, to test against Fedora 34 and 35, define a test matrix in JSON format as follows:
+Define a test matrix in JSON format. For example, to test against Fedora 34 and 35:
 
 ```
 {
