@@ -17,6 +17,7 @@
 
 * link:https://www.dogtagpki.org/wiki/JSS_Testing[JSS Testing]
 * link:Testing-PKCS11Constants[Testing PKCS11Constants]
+* link:Configuring-Test-Repository[Configuring Test Repository]
 * link:Configuring-Test-Matrix[Configuring Test Matrix]
 
 = Packaging =
