@@ -29,7 +29,7 @@ Then create the secret:
 
 = Resetting Test Matrix =
 
-To remove the secret:
+To reset the test matrix, remove the secret:
 
 * Go to *Settings* -> *Secrets*.
 * Click *Remove* next to `BASE64_MATRIX`.
