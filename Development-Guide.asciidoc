@@ -1,3 +1,7 @@
+= Repositories =
+
+* link:https://dev.azure.com/dogtagpki/jss[Azure DevOps]
+
 = Development =
 
 * link:https://www.dogtagpki.org/wiki/JSS_Development[JSS Development]
