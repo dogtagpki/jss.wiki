@@ -12,6 +12,7 @@ NOTE: As much of the JSS documentation is sorely out-of-date, updated informatio
 = Documentation =
 
 * link:Introduction[Introduction]
+* link:Programming-Guide[Programming Guide]
 * link:Development-Guide[Development Guide]
 * link:https://github.com/dogtagpki/jss/tree/master/docs/changes[Changes]
 
