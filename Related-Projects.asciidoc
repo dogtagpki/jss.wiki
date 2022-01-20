@@ -1,0 +1,2 @@
+* link:https://www.dogtagpki.org/wiki/CMake[CMake]
+* link:https://www.candlepinproject.org[Candlepin]
