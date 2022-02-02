@@ -1,6 +1,6 @@
 = Java Security Provider =
 
-* link:https://www.dogtagpki.org/wiki/JSS_KeyStore[JSS KeyStore]
+* link:JSS-KeyStore[JSS KeyStore]
 
 = Tomcat Connector =
 
