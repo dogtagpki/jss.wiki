@@ -1,0 +1,63 @@
+= SSL Socket Listener =
+
+Since version 4.4.1 JSS provides an interface to register SSL socket listener which will be invoked when the SSL socket receives or sends SSL alert.
+
+= Listener Interface =
+
+The listener interface is defined in link:https://hg.mozilla.org/projects/jss/file/tip/org/mozilla/jss/ssl/SSLSocketListener.java[SSLSocketListener.java]:
+
+----
+public interface SSLSocketListener {
+
+    public void alertReceived(SSLAlertEvent event);
+    public void alertSent(SSLAlertEvent event);
+    public void handshakeCompleted(SSLHandshakeCompletedEvent event);
+}
+----
+
+= Listener Implementation =
+
+The listener can be implemented as follows:
+
+----
+public class MySocketListener implements SSLSocketListener {
+
+    @Override
+    public void alertReceived(SSLAlertEvent event) {
+        ...
+    }
+
+    @Override
+    public void alertSent(SSLAlertEvent event) {
+        ...
+    }
+
+    @Override
+    public void handshakeCompleted(SSLHandshakeCompletedEvent event) {
+        ...
+    }
+}
+----
+
+For example, see link:https://github.com/dogtagpki/pki/blob/master/base/server/cms/src/org/dogtagpki/server/PKIServerSocketListener.java[PKIServerSocketListener.java] in PKI.
+
+= Registration =
+
+To register the above listener:
+
+----
+SSLSocket socket = ...;
+SSLSocketListener listener = ...;
+
+socket.addSocketListener(listener);
+----
+
+For example, see link:https://github.com/dogtagpki/tomcatjss/blob/master/src/org/apache/tomcat/util/net/jss/JSSSocketFactory.java[JSSSocketFactory.acceptSocket()] in Tomcat JSS.
+
+= References =
+
+* link:https://www.dogtagpki.org/wiki/JSS_API[JSS API]
+* link:https://bugzilla.mozilla.org/show_bug.cgi?id=1348856[JSS Bug #1348856: SSL socket listener]
+* link:https://www.dogtagpki.org/wiki/NSS_SSL_Alert_Callback[NSS SSL Alert Callback]
+* link:https://www.dogtagpki.org/wiki/Tomcat_JSS_Socket_Listener[Tomcat JSS Socket Listener]
+* link:https://github.com/dogtagpki/pki/wiki/SSL-Audit-Design[SSL Audit Design]
