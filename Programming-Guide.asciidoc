@@ -3,6 +3,10 @@
 * link:JSS-KeyStore[JSS KeyStore]
 * link:JSS-SSL-Socket-Listener[JSS SSL Socket Listener]
 
+= JSS Engine =
+
+* link:https://github.com/dogtagpki/jss/blob/master/docs/usage/jssengine.md[JSS Engine]
+
 = Tomcat Connector =
 
 * link:https://github.com/dogtagpki/tomcatjss[Tomcat JSS]
