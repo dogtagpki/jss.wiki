@@ -5,6 +5,7 @@
 * link:JSS-SecureRandom[JSS SecureRandom]
 * link:CryptoManager[CryptoManager]
 * link:CryptoToken[CryptoToken]
+* link:CryptoStore[CryptoStore]
 
 = JSS Engine =
 
