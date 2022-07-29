@@ -8,6 +8,7 @@
 * link:https://pagure.io/jss/issues[JSS Pagure Tickets]
 * link:https://bugzilla.mozilla.org/buglist.cgi?list_id=14093241&resolution=---&classification=Components&query_format=advanced&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&product=JSS[JSS Mozilla Tickets]
 * link:https://github.com/dogtagpki/jss/blob/master/docs/pkcs11_constants.md[Regenerating PKCS11Constants]
+* link:PK11SecureRandom-Design[PK11SecureRandom Design]
 
 = Builds =
 
