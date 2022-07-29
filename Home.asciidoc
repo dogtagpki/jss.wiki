@@ -23,6 +23,5 @@ NOTE: As much of the JSS documentation is sorely out-of-date, updated informatio
 * link:https://www.dogtagpki.org/wiki/Java_PKCS11[Java PKCS11]
 * link:https://www.dogtagpki.org/wiki/JNI[JNI]
 * link:https://www.dogtagpki.org/wiki/Tomcat_JSS[Tomcat JSS]
-* link:https://www.dogtagpki.org/wiki/Random_Number_Generator[Random Number Generator]
 * link:https://www.dogtagpki.org/wiki/JSSE[JSSE]
 * link:https://github.com/candlepin/candlepin[Candlepin]
