@@ -26,3 +26,14 @@ JSS provides a FIPS 140-2 compliant random number generator called link:https://
 SecureRandom random = SecureRandom.getInstance("pkcs11prng", "Mozilla-JSS");
 ----
 
+= See Also =
+
+* link:PK11SecureRandom-Design[PK11SecureRandom Design]
+* link:http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90Ar1.pdf[NIST Special Publication 800-90A: Recommendation for Random Number Generation Using Deterministic Random Bit Generators]
+* link:http://csrc.nist.gov/publications/drafts/800-90/sp800-90b_second_draft.pdf[NIST Special Publication 800-90B: Recommendation for the Entropy Sources Used for Random Bit Generation]
+* link:http://csrc.nist.gov/publications/drafts/800-90/sp800_90c_second_draft.pdf[NIST Special Publication 800-90C: Recommendation for Random Bit Generator (RBG) Constructions]
+* link:https://tersesystems.com/2015/12/17/the-right-way-to-use-securerandom/[The Right Way to Use SecureRandom]
+* link:https://docs.oracle.com/javase/8/docs/api/java/security/SecureRandom.html[Class SecureRandom]
+* link:http://moi.vonos.net/java/securerandom/[Using the SecureRandom Class]
+* link:https://blogs.oracle.com/java-platform-group/thats-so-securerandom[That's so SecureRandom]
+* link:https://www.synopsys.com/blogs/software-security/proper-use-of-javas-securerandom/[Proper use of Java SecureRandom]
