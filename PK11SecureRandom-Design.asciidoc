@@ -1,0 +1,40 @@
+The link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11SecureRandom.java[PK11SecureRandom] can be used as follows:
+
+----
+SecureRandom random = SecureRandom.getInstance("pkcs11prng", "Mozilla-JSS");
+----
+
+The `Mozilla-JSS` refers to link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/JSSProvider.java[JSSProvider] which maps the `pkcs11prng` to link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/provider/java/security/JSSSecureRandomSpi.java[JSSSecureRandomSpi]:
+
+----
+public final class JSSProvider extends java.security.Provider {
+
+    public JSSProvider() {
+        super("Mozilla-JSS", JSS_VERSION, "Provides Signature, Message Digesting, and RNG");
+
+        put("SecureRandom.pkcs11prng", "org.mozilla.jss.provider.java.security.JSSSecureRandomSpi");
+    }
+}
+----
+
+The `JSSSecureRandomSpi` uses a random number generator provided by the link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/crypto/TokenSupplierManager.java[TokenSupplierManager]:
+
+----
+JSSSecureRandom engine = TokenSupplierManager.getTokenSupplier().getSecureRNG();
+----
+
+The `TokenSupplierManager` uses link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/CryptoManager.java[CryptoManager] which returns a `PK11SecureRandom` instance:
+
+----
+public final class CryptoManager implements TokenSupplier {
+
+    protected CryptoManager()  {
+        TokenSupplierManager.setTokenSupplier(this);
+        reloadModules();
+    }
+
+    public JSSSecureRandom getSecureRNG() {
+        return new PK11SecureRandom();
+    }
+}
+----
