@@ -6,6 +6,7 @@
 * link:CryptoManager[CryptoManager]
 * link:CryptoToken[CryptoToken]
 * link:CryptoStore[CryptoStore]
+* link:Exceptions[Exceptions]
 
 = JSS Engine =
 
