@@ -1,4 +1,4 @@
-The link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11SecureRandom.java[PK11SecureRandom] can be used as follows:
+link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11SecureRandom.java[PK11SecureRandom] can be used as follows:
 
 ----
 SecureRandom random = SecureRandom.getInstance("pkcs11prng", "Mozilla-JSS");
