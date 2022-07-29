@@ -4,6 +4,7 @@
 * link:JSS-SSL-Socket-Listener[JSS SSL Socket Listener]
 * link:JSS-SecureRandom[JSS SecureRandom]
 * link:CryptoManager[CryptoManager]
+* link:CryptoToken[CryptoToken]
 
 = JSS Engine =
 
