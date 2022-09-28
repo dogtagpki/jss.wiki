@@ -1,6 +1,6 @@
 = Repositories =
 
-* link:https://dev.azure.com/dogtagpki/jss[Azure DevOps Repository]
+* link:Azure-DevOps-Repository[Azure DevOps Repository]
 
 = Development =
 
