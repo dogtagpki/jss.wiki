@@ -1,3 +1,15 @@
+= Configuring Java Source and Target Versions in CMake =
+
+Java source and target versions are hard-coded in link:https://github.com/dogtagpki/jss/blob/master/cmake/Java.cmake#L87-L88[cmake/Java.cmake]:
+
+----
+COMMAND ${Java_JAVAC_EXECUTABLE}
+    ...
+    -source 17
+    -target 17
+    ...
+----
+
 = Configuring Java Source and Target Versions in Maven =
 
 Java source and target versions are hard-coded in link:https://github.com/dogtagpki/jss/blob/master/base/pom.xml#L54-L55[base/pom.xml]:
