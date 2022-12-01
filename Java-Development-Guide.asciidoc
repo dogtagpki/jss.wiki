@@ -1,3 +1,13 @@
+= Java Dependency =
+
+Java dependency is defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L58-L60[jss.spec]:
+
+----
+%define java_devel java-17-openjdk-devel
+%define java_headless java-17-openjdk-headless
+%define java_home %{_jvmdir}/jre-17-openjdk
+----
+
 = Configuring Java Source and Target Versions in CMake =
 
 Java source and target versions are hard-coded in link:https://github.com/dogtagpki/jss/blob/master/cmake/Java.cmake#L87-L88[cmake/Java.cmake]:
