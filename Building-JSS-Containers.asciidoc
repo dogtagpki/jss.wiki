@@ -1,0 +1,15 @@
+= Dockerfile =
+
+JSS link:https://github.com/dogtagpki/jss/blob/master/Dockerfile[Dockerfile] is located at the top-level source directory.
+
+= Building JSS Builder Container =
+
+----
+$ podman build -f Dockerfile -t jss-builder .
+----
+
+= Building JSS Runner Container =
+
+----
+$ podman build -f Dockerfile -t jss-runner .
+----
