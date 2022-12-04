@@ -1,0 +1,68 @@
+= Overview =
+
+NOTE: As of April 6, 2018, JSS has been migrated from Mercurial on Mozilla to Git on Github.
+
+Legacy JSS information can still be found at:
+
+* link:https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/JSS[JSS Project on Mozilla]
+* link:https://hg.mozilla.org/projects/jss/[JSS Source Repository on Mozilla]
+* link:https://dxr.mozilla.org/mozilla/source/security/jss/[Browse JSS Sources on Mozilla]
+* link:https://www-archive.mozilla.org/projects/security/pki/jss/index.html[Network Security Services for Java (JSS)]
+
+= Prerequisites =
+
+----
+$ dnf install mercurial git-remote-hg
+----
+
+= Getting Source Code =
+
+To get JSS source repository using Mercurial:
+
+----
+$ hg clone https://hg.mozilla.org/projects/jss jss
+----
+
+If the source repository is already available, it can be updated with the following commands:
+
+----
+$ hg pull
+$ hg update
+----
+
+To get JSS source repository using Git:
+
+----
+$ git clone hg::https://hg.mozilla.org/projects/jss jss
+----
+
+If the source repository is already available, it can be updated with the following command:
+
+----
+$ git pull
+----
+
+= Applying a Patch =
+
+----
+$ hg import <patch>
+$ hg push ssh://hg.mozilla.org/projects/jss
+----
+
+= Creating Source Tarball =
+
+If the JSS source repository was cloned using Mercurial, execute the following:
+
+----
+$ hg archive --prefix jss-4.4.3/jss/ jss-4.4.3.tar.gz
+----
+
+If the JSS source repository was cloned using Git, execute the following:
+
+----
+$ git archive --format=tar.gz --prefix jss-4.4.3/jss/ -o jss-4.4.3.tar.gz -v HEAD
+----
+
+= See Also =
+
+* link:https://www.dogtagpki.org/wiki/Mercurial[Mercurial]
