@@ -18,7 +18,7 @@ NOTE: As much of the JSS documentation is sorely out-of-date, updated informatio
 
 = See Also =
 
-* link:https://www.dogtagpki.org/wiki/JSS_on_Mozilla[JSS on Mozilla]
+* link:Mozilla-JSS[Mozilla JSS]
 * link:https://www.dogtagpki.org/wiki/Java[Java]
 * link:https://www.dogtagpki.org/wiki/Java_PKCS11[Java PKCS11]
 * link:https://www.dogtagpki.org/wiki/JNI[JNI]
