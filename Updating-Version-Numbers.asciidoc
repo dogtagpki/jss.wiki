@@ -1,3 +1,7 @@
+= Overview =
+
+This page describes how to update the version number, release number, and development phase in JSS.
+
 = Updating Version Number in RPM Spec =
 
 The version number, release number, and development phase are defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec[jss.spec].
