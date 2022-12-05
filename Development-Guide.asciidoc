@@ -10,7 +10,7 @@
 * link:https://github.com/dogtagpki/jss/blob/master/docs/pkcs11_constants.md[Regenerating PKCS11Constants]
 * link:PK11SecureRandom-Design[PK11SecureRandom Design]
 * link:Java-Development-Guide[Java Development Guide]
-* link:Updating-Version-Numbers[Updating Version Numbers]
+* link:Updating-Version-Number[Updating Version Number]
 
 = Builds =
 
