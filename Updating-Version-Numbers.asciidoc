@@ -31,7 +31,7 @@ The development phase is defined in the following parameter:
 The version number and development phase are also defined link:https://github.com/dogtagpki/jss/blob/master/cmake/JSSConfig.cmake[cmake/JSSConfig.cmake]:
 
 ----
-jss_config_version(5 3 0 1)
+jss_config_version(5 4 0 1)
 ----
 
 = See Also =
