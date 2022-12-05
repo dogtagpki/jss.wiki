@@ -1,0 +1,29 @@
+= Updating Version Number =
+
+The version number defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L8-L10[the following parameters] in `jss.spec`:
+
+----
+%global         major_version 5
+%global         minor_version 4
+%global         update_version 0
+----
+
+= Updating Release Number =
+
+The release number defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L15[the following parameter] in `jss.spec`:
+
+----
+%global         release_number 0.1
+----
+
+= Updating Development Phase =
+
+The development phase isdefined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L21[the following parameter] in `jss.spec`:
+
+----
+%global         phase alpha1
+----
+
+= See Also =
+
+* link:https://github.com/dogtagpki/pki/wiki/Development-Stages[Development Stages]
