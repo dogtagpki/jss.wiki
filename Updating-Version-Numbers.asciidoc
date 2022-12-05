@@ -1,6 +1,8 @@
-= Updating Version Number =
+= Updating Version Number in RPM Spec =
 
-The version number defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L8-L10[the following parameters] in `jss.spec`:
+The version number, release number, and development phase are defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec[jss.spec].
+
+The version number is defined in the following parameters:
 
 ----
 %global         major_version 5
@@ -8,20 +10,24 @@ The version number defined in link:https://github.com/dogtagpki/jss/blob/master/
 %global         update_version 0
 ----
 
-= Updating Release Number =
-
-The release number defined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L15[the following parameter] in `jss.spec`:
+The release number is defined in the following parameter:
 
 ----
 %global         release_number 0.1
 ----
 
-= Updating Development Phase =
-
-The development phase isdefined in link:https://github.com/dogtagpki/jss/blob/master/jss.spec#L21[the following parameter] in `jss.spec`:
+The development phase is defined in the following parameter:
 
 ----
 %global         phase alpha1
+----
+
+= Updating Version Number in CMake =
+
+The version number and development phase are also defined link:https://github.com/dogtagpki/jss/blob/master/cmake/JSSConfig.cmake[cmake/JSSConfig.cmake]:
+
+----
+jss_config_version(5 3 0 1)
 ----
 
 = See Also =
