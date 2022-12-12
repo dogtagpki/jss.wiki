@@ -2,22 +2,34 @@
 
 JSS link:https://github.com/dogtagpki/jss/blob/master/Dockerfile[Dockerfile] is located at the top-level source directory.
 
-= Building JSS Builder Container =
+= Building JSS Builder Image =
 
 ----
 $ podman build -f Dockerfile -t jss-builder .
 ----
 
-= Building JSS Runner Container =
+= Building JSS Runner Image =
 
 ----
 $ podman build -f Dockerfile -t jss-runner .
 ----
 
-= Releasing JSS Containers to Quay.io =
+= Releasing JSS Images to Quay.io =
 
 == Authentication ==
 
 ----
 $ podman login -u="<username>+github" -p="..." quay.io
+----
+
+== Tagging JSS Images ==
+
+----
+$ podman tag localhost/jss-builder quay.io/edewata/jss-builder
+----
+
+== Pushing JSS Images ==
+
+----
+$ podman push quay.io/edewata/jss-builder
 ----
