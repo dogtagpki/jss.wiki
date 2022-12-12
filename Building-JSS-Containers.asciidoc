@@ -13,3 +13,11 @@ $ podman build -f Dockerfile -t jss-builder .
 ----
 $ podman build -f Dockerfile -t jss-runner .
 ----
+
+= Releasing JSS Containers to Quay.io =
+
+== Authentication ==
+
+----
+$ podman login -u="<username>+github" -p="..." quay.io
+----
