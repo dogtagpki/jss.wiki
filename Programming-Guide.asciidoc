@@ -6,6 +6,7 @@
 * link:CryptoManager[CryptoManager]
 * link:CryptoToken[CryptoToken]
 * link:CryptoStore[CryptoStore]
+* link:Keys[Keys]
 * link:Certificates[Certificates]
 * link:Exceptions[Exceptions]
 
