@@ -1,7 +1,6 @@
 = KeyPairGenerator =
 
 * link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.java[PK11KeyPairGenerator.java]
-* link:https://github.com/dogtagpki/jss/blob/master/native/src/main/native/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.c[PK11KeyPairGenerator.c]
 
 = JSS_PK11_generateKeyPairWithOpFlags() =
 
@@ -43,3 +42,5 @@ if (sensitive) {
     (CK_FLAGS) op_flags_mask /* the ones we don't want*/,
     NULL /* default PW callback */);
 ----
+
+See also:
