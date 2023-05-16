@@ -1,3 +1,48 @@
+= PK11KeyGenerator =
+
+----
+private boolean temporaryKeyMode = true;
+
+//  1: sensitive
+//  0: insensitive
+// -1: unspecified (token dependent)
+private int sensitiveKeyMode = -1;
+----
+
+See also:
+
+* link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11KeyGenerator.java[PK11KeyGenerator.java]
+
+= Java_org_mozilla_jss_pkcs11_PK11KeyGenerator_generateNormal() =
+
+----
+PK11AttrFlags attrFlags=0;
+
+if (!temporary) {
+    attrFlags |= (PK11_ATTR_TOKEN | PK11_ATTR_PRIVATE);
+}
+
+if (sensitive == 1) {
+    attrFlags |= PK11_ATTR_SENSITIVE;
+} else if (sensitive == 0) {
+    attrFlags |= PK11_ATTR_INSENSITIVE;
+}
+
+skey = PK11_TokenKeyGenWithFlags(
+    slot,
+    mech,
+    NULL /*param*/,
+    strength/8 /*in bytes*/,
+    NULL /*keyid*/,
+    opFlags,
+    attrFlags,
+    NULL /*wincx*/);
+----
+
+See also:
+
+* link:https://github.com/dogtagpki/jss/blob/master/native/src/main/native/org/mozilla/jss/pkcs11/PK11KeyGenerator.c[PK11KeyGenerator.c]
+
 = PK11KeyPairGenerator =
 
 ----
