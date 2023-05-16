@@ -1,0 +1,45 @@
+= KeyPairGenerator =
+
+* link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.java[PK11KeyPairGenerator.java]
+* link:https://github.com/dogtagpki/jss/blob/master/native/src/main/native/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.c[PK11KeyPairGenerator.c]
+
+= JSS_PK11_generateKeyPairWithOpFlags() =
+
+----
+PK11AttrFlags attrFlags = 0;
+
+if (temporary) {
+    attrFlags |= PK11_ATTR_SESSION;
+} else {
+    attrFlags |= PK11_ATTR_TOKEN;
+}
+
+if (extractable == 1) {
+    attrFlags |= PK11_ATTR_EXTRACTABLE;
+} else if (extractable == 0) {
+    attrFlags |= PK11_ATTR_UNEXTRACTABLE;
+}
+
+// The default of sensitive is set this way to be backward compatible.
+if (sensitive == -1) {
+    sensitive = !temporary;
+}
+
+// The PRIVATE/PUBLIC attributes are set this way to be backward
+// compatible with the original PK11_GenerateKeyPair call.
+if (sensitive) {
+    attrFlags |= (PK11_ATTR_SENSITIVE | PK11_ATTR_PRIVATE);
+} else {
+    attrFlags |= (PK11_ATTR_INSENSITIVE | PK11_ATTR_PUBLIC);
+}
+
+*privk = PK11_GenerateKeyPairWithOpFlags(
+    slot,
+    mechanism,
+    params, 
+    pubk,
+    attrFlags,
+    (CK_FLAGS) op_flags,
+    (CK_FLAGS) op_flags_mask /* the ones we don't want*/,
+    NULL /* default PW callback */);
+----
