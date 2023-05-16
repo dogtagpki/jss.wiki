@@ -1,4 +1,23 @@
-= KeyPairGenerator =
+= PK11KeyPairGenerator =
+
+----
+private boolean temporaryPairMode = false;
+
+//  1: sensitive
+//  0: insensitive
+// -1: sensitive if temporaryPairMode is false,
+//     insensitive if temporaryPairMode is true
+//     (the default depends on temporaryPairMode for backward
+//     compatibility)
+private int sensitivePairMode = -1;
+
+//  1: extractable
+//  0: unextractable
+// -1: unspecified (token dependent)
+private int extractablePairMode = -1;
+----
+
+See also:
 
 * link:https://github.com/dogtagpki/jss/blob/master/base/src/main/java/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.java[PK11KeyPairGenerator.java]
 
@@ -44,3 +63,5 @@ if (sensitive) {
 ----
 
 See also:
+
+* link:https://github.com/dogtagpki/jss/blob/master/native/src/main/native/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.c[PK11KeyPairGenerator.c]
