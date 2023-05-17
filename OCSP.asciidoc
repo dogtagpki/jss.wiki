@@ -1,0 +1,19 @@
+= Configuration =
+
+----
+CryptoManager manager = CryptoManager.getInstance();
+
+manager.configureOCSP(
+    true,
+    ocspResponderURL,
+    ocspResponderCertNickname
+);
+
+manager.OCSPCacheSettings(
+    ocspCacheSize,
+    ocspMinCacheEntryDuration,
+    ocspMaxCacheEntryDuration
+);
+
+manager.setOCSPTimeout(ocspTimeout);
+----
