@@ -10,6 +10,7 @@ Thanks!
 = Documentation =
 
 * link:Introduction[Introduction]
+* link:User-Guide[User Guide]
 * link:Programming-Guide[Programming Guide]
 * link:Development-Guide[Development Guide]
 * link:https://github.com/dogtagpki/jss/tree/master/docs/changes[Changes]
