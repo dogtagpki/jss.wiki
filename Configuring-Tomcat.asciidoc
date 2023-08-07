@@ -1,4 +1,10 @@
-= JSS Configuration =
+= Overview =
+
+This page describes the process to configure Tomcat to use JSS.
+
+**Availability**: JSS 5.5
+
+= Configuring JSS =
 
 Create `/var/lib/tomcats/pki/conf/jss.conf`:
 
@@ -13,7 +19,7 @@ Then:
 $ chown tomcat.tomcat /var/lib/tomcats/pki/conf/jss.conf
 ----
 
-= Tomcat Listener =
+= Configuring Tomcat =
 
 Add the following element into `/var/lib/tomcats/pki/conf/server.xml`:
 
