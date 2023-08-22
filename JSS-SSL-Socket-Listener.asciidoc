@@ -54,9 +54,8 @@ socket.addSocketListener(listener);
 
 For example, see link:https://github.com/dogtagpki/tomcatjss/blob/master/src/org/apache/tomcat/util/net/jss/JSSSocketFactory.java[JSSSocketFactory.acceptSocket()] in Tomcat JSS.
 
-= References =
+= See Also =
 
-* link:https://www.dogtagpki.org/wiki/JSS_API[JSS API]
 * link:https://bugzilla.mozilla.org/show_bug.cgi?id=1348856[JSS Bug #1348856: SSL socket listener]
 * link:https://www.dogtagpki.org/wiki/NSS_SSL_Alert_Callback[NSS SSL Alert Callback]
 * link:https://github.com/dogtagpki/tomcatjss/wiki/Tomcat-JSS-Socket-Listener[Tomcat JSS Socket Listener]
