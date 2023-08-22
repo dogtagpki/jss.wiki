@@ -57,6 +57,6 @@ For example, see link:https://github.com/dogtagpki/tomcatjss/blob/master/src/org
 = See Also =
 
 * link:https://bugzilla.mozilla.org/show_bug.cgi?id=1348856[JSS Bug #1348856: SSL socket listener]
-* link:https://www.dogtagpki.org/wiki/NSS_SSL_Alert_Callback[NSS SSL Alert Callback]
+* link:https://github.com/dogtagpki/nss/wiki/SSL-Alert-Callback[NSS SSL Alert Callback]
 * link:https://github.com/dogtagpki/tomcatjss/wiki/Tomcat-JSS-Socket-Listener[Tomcat JSS Socket Listener]
 * link:https://github.com/dogtagpki/pki/wiki/SSL-Audit-Design[SSL Audit Design]
