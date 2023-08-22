@@ -110,3 +110,12 @@ if (sensitive) {
 See also:
 
 * link:https://github.com/dogtagpki/jss/blob/master/native/src/main/native/org/mozilla/jss/pkcs11/PK11KeyPairGenerator.c[PK11KeyPairGenerator.c]
+
+= Utilities =
+
+----
+JSS_PK11_getPrivKeyPtr(JNIEnv *env, jobject privkObject, SECKEYPrivateKey** ptr)
+JSS_PK11_getPubKeyPtr(JNIEnv *env, jobject pubkObject, SECKEYPublicKey** ptr)
+jobject JSS_PK11_wrapPrivKey(JNIEnv *env, SECKEYPrivateKey **privk)
+jobject JSS_PK11_wrapPubKey(JNIEnv *env, SECKEYPublicKey **pKey)
+----
