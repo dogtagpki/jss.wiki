@@ -1,6 +1,6 @@
 = Java Security Provider =
 
-* link:Symbols[Symbols]
+* link:https://www.dogtagpki.org/wiki/JSS_Provider[JSS Provider]
 * link:JSS-KeyStore[JSS KeyStore]
 * link:JSS-SSL-Socket-Listener[JSS SSL Socket Listener]
 * link:JSS-SecureRandom[JSS SecureRandom]
@@ -12,6 +12,7 @@
 * link:OCSP[OCSP]
 * link:SSL[SSL]
 * link:Exceptions[Exceptions]
+* link:Symbols[Symbols]
 
 = JSS Engine =
 
