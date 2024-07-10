@@ -1,6 +1,6 @@
 = Maven =
 
-* link:Maven-Repository[Maven Repository]
+* link:Maven[Maven]
 
 = Java Security Provider =
 
