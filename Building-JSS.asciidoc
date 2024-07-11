@@ -26,6 +26,14 @@ $ mvn -pl '!native,!symkey' package
 
 = Building JSS RPM Packages =
 
+To install RPM build dependencies:
+
+```
+$ dnf builddep --spec jss.spec
+```
+
+To build RPM packages:
+
 ```
 $ ./build.sh rpm
 ```
