@@ -6,6 +6,12 @@ $ ./build.sh dist
 
 = Building JSS with Maven =
 
+To download dependencies:
+
+```
+$ mvn dependency:resolve
+```
+
 To build all packages:
 
 ```
