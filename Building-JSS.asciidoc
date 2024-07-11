@@ -24,7 +24,7 @@ To build Java packages only:
 $ mvn -pl '!native,!symkey' package
 ```
 
-= Building JSS RPM Packages =
+= Buildin RPM Packages =
 
 To install RPM build dependencies:
 
