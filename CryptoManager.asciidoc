@@ -6,6 +6,8 @@ CryptoManager.initialize(nssDatabasePath);
 CryptoManager cm = CryptoManager.getInstance();
 ----
 
+See also link:https://github.com/dogtagpki/nss/wiki/NSS-Initialization-API[NSS Initialization API].
+
 = Certificates =
 
 To import CA cert chain:
