@@ -49,3 +49,5 @@ Password password = new Password(chars);
 token.login(password);
 password.clear();
 ----
+
+See also link:https://github.com/dogtagpki/nss/wiki/PKCS11-Authentication-API[PKCS #11 Authentication API].
