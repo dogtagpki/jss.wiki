@@ -13,6 +13,12 @@ To get all certificates:
 X509Certificate certs = store.getCertificates();
 ----
 
+To import a certificate:
+
+----
+X509Certificate cert = store.importCert(bytes, nickname);
+----
+
 To delete a certificate:
 
 ----
