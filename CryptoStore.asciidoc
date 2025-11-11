@@ -10,7 +10,7 @@ CryptoStore store = token.getCryptoStore();
 To get all certificates:
 
 ----
-X509Certificate certs = store.getCertificates();
+X509Certificate[] certs = store.getCertificates();
 ----
 
 To import a certificate:
