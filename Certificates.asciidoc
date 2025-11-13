@@ -18,7 +18,7 @@ manager.importCACertPackage(bytes);
 
 The nicknames will be automatically generated based on the Subject DN.
 
-= Importing user CA certificate =
+= Importing User CA certificate =
 
 To import a chain of CA certificates where the leaf certificate is also a user certificate:
 
@@ -27,7 +27,7 @@ CryptoManager manager = CryptoManager.getInstance();
 manager.importUserCACertPackage(bytes, nickname);
 ----
 
-= Importing user certificate =
+= Importing Certificate Chain =
 
 To import a chain of certificates where the leaf certificate is a user certificate:
 
@@ -35,6 +35,9 @@ To import a chain of certificates where the leaf certificate is a user certifica
 CryptoManager manager = CryptoManager.getInstance();
 manager.importCertPackage(bytes, nickname);
 ----
+
+The user certificate will be imported using `PK11_ImportDERCertForKey()`
+and the CA certificates will be imported using `CERT_ImportCAChainTrusted()`.
 
 = Importing SSL certificate into NSS database =
 
